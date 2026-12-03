@@ -13,6 +13,12 @@ I designed File Selection and tested the module with forensic images. The code w
 ## Requirements
 Autopsy 4.23.1 on Windows.
 
+## Module Location
+FileSelection-1.10.nbm in this folder.
+
+## Source Code
+https://github.com/KevinJoon/FileSelection.nbm
+
 ## Install
 In Autopsy: **Tools > Plugins > Downloaded > Add Plugins...**, choose `FileSelection-1.10.nbm`, then **Install**.
 
